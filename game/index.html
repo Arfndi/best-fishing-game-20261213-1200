@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfin Lake — One Day of Fishing</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="lake" width="1280" height="480" aria-label="Emberfin Lake fishing game"></canvas>
+  <p id="fallback">Emberfin Lake needs a desktop browser with canvas and JavaScript enabled.</p>
+</main>
+<!-- Classic scripts in dependency order, so the game also plays from file:// -->
+<script src="src/species.js"></script>
+<script src="src/lake-state.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/scene.js"></script>
+<script src="src/actors.js"></script>
+<script src="src/panels.js"></script>
+<script src="src/game.js"></script>
+</body>
+</html>
